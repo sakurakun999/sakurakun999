@@ -91,32 +91,6 @@ Cloudflare Workersのエッジ実行やService Workerによるオフライン対
 
 ---
 
-### 📊 GitHub Activity & Stats
-
-<div align="center">
-  <!-- Profile details -->
-  <img src="https://raw.githubusercontent.com/sakurakun999/sakurakun999/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile-details" width="100%" />
-  <br/><br/>
-  <!-- Repos per language & most commit language -->
-  <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
-    <img src="https://raw.githubusercontent.com/sakurakun999/sakurakun999/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos-per-language" width="48%" />
-    <img src="https://raw.githubusercontent.com/sakurakun999/sakurakun999/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most-commit-language" width="48%" />
-  </div>
-  <br/>
-  <!-- Stats & productive time -->
-  <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
-    <img src="https://raw.githubusercontent.com/sakurakun999/sakurakun999/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="stats" width="48%" />
-    <img src="https://raw.githubusercontent.com/sakurakun999/sakurakun999/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive-time" width="48%" />
-  </div>
-  <br/>
-  <!-- Trophy -->
-  <img src="https://github-profile-trophy.vercel.app/?username=sakurakun999&theme=tokyonight&margin-w=8&margin-h=8&no-frame=true&row=1&column=7" alt="trophy" width="100%" />
-</div>
-
-<br/>
-
----
-
 <div align="center">
 
 ### 📬 Connect
